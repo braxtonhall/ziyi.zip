@@ -1,5 +1,35 @@
 {
 	"reviews": {
+		"https://letterboxd.com/ziyiyan/film/the-calm/": {
+			"year": 2026,
+			"month": 12,
+			"day": 5,
+			"movie": {
+				"title": "The Calm",
+				"year": 1980,
+				"url": "https://letterboxd.com/film/the-calm/",
+				"backdrop": null,
+				"poster": "https://a.ltrbxd.com/resized/film-poster/8/7/4/9/3/87493-the-calm-0-600-0-900-crop.jpg?v=32611ae193"
+			},
+			"tags": ["cinematheque ca", "w/ yiwei", "w/ saher", "w/ dylan"],
+			"content": "<p>Rage when you&nbsp;should</p>",
+			"heart": 1
+		},
+		"https://letterboxd.com/ziyiyan/film/gangsterism/": {
+			"year": 2026,
+			"month": 12,
+			"day": 7,
+			"movie": {
+				"title": "Gangsterism",
+				"year": 2025,
+				"url": "https://letterboxd.com/film/gangsterism/",
+				"backdrop": null,
+				"poster": "https://a.ltrbxd.com/resized/film-poster/1/3/9/9/0/8/6/1399086-gangsterism-0-600-0-900-crop.jpg?v=7ccf305689"
+			},
+			"tags": ["cinematheque ca"],
+			"content": "<p>Why are we always&nbsp;criminals</p>",
+			"heart": 1
+		},
 		"https://letterboxd.com/ziyiyan/film/center-stage-1991/": {
 			"year": 2026,
 			"month": 11,
@@ -2301,7 +2331,7 @@
 				"year": 2007,
 				"url": "https://letterboxd.com/film/pitcher-of-colored-light/",
 				"backdrop": null,
-				"poster": "https://a.ltrbxd.com/resized/film-poster/2/5/5/9/4/1/255941-pitcher-of-colored-light-0-600-0-900-crop.jpg?v=8d021682b7"
+				"poster": "https://a.ltrbxd.com/resized/film-poster/2/5/5/9/4/1/255941-pitcher-of-colored-light-0-600-0-900-crop.jpg?v=6a5bd8afdb"
 			},
 			"tags": ["cinematheque ca"],
 			"content": "<p>Neko</p>",
