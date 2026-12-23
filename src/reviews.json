@@ -1,5 +1,84 @@
 {
 	"reviews": {
+		"https://letterboxd.com/ziyiyan/film/rex-a-dinosaurs-story/": {
+			"year": 2026,
+			"month": 12,
+			"day": 20,
+			"movie": {
+				"title": "Rex: A Dinosaur’s Story",
+				"year": 1993,
+				"url": "https://letterboxd.com/film/rex-a-dinosaurs-story/",
+				"backdrop": "https://a.ltrbxd.com/resized/sm/upload/ht/6a/g4/wn/AsuFYXE29KwC9csN6BicWRK0xDa-1920-1920-1080-1080-crop-000000.jpg?v=759c4d08c8",
+				"poster": "https://a.ltrbxd.com/resized/film-poster/5/5/3/4/6/9/553469-rex-a-dinosaurs-story-0-600-0-900-crop.jpg?v=46a03956f8"
+			},
+			"tags": ["cinematheque ca"],
+			"content": "<p>Are kids with bad parents will be good&nbsp;parents?</p>",
+			"heart": 1
+		},
+		"https://letterboxd.com/ziyiyan/film/camera-buff/": {
+			"year": 2026,
+			"month": 12,
+			"day": 20,
+			"movie": {
+				"title": "Camera Buff",
+				"year": 1979,
+				"url": "https://letterboxd.com/film/camera-buff/",
+				"backdrop": "https://a.ltrbxd.com/resized/sm/upload/tq/ej/2m/rm/camera-buff-1200-1200-675-675-crop-000000.jpg?v=811ab15286",
+				"poster": "https://a.ltrbxd.com/resized/film-poster/2/2/9/0/2/22902-camera-buff-0-600-0-900-crop.jpg?v=cdb9b38026"
+			},
+			"tags": ["cinematheque ca", "w/ saher"],
+			"content": "<p>Hypocrisy and cynicism is a viscous cycle to&nbsp;success</p>",
+			"heart": 1
+		},
+		"https://letterboxd.com/ziyiyan/film/that-day-on-the-beach/1/": {
+			"year": 2026,
+			"month": 12,
+			"day": 17,
+			"movie": {
+				"title": "That Day, on the Beach",
+				"year": 1983,
+				"url": "https://letterboxd.com/film/that-day-on-the-beach/",
+				"backdrop": "https://a.ltrbxd.com/resized/sm/upload/m9/3c/hd/4i/that%20day%20on%20th%20beach-1200-1200-675-675-crop-000000.jpg?v=1fc9b15078",
+				"poster": "https://a.ltrbxd.com/resized/sm/upload/74/e3/es/r5/m8cLo2QlY89jQqbeGevyaJXxUaD-0-600-0-900-crop.jpg?v=da50a8b2e2"
+			},
+			"tags": ["cinematheque ca", "w/ catherine", "w/ alex", "w/ boyan"],
+			"content": "<p>Edward Yang should stop making exactly the film i need right now from 40 years&nbsp;ago</p>",
+			"heart": 1,
+			"rating": 5,
+			"rewatch": 1
+		},
+		"https://letterboxd.com/ziyiyan/film/black-christmas/1/": {
+			"year": 2026,
+			"month": 12,
+			"day": 12,
+			"movie": {
+				"title": "Black Christmas",
+				"year": 1974,
+				"url": "https://letterboxd.com/film/black-christmas/",
+				"backdrop": "https://a.ltrbxd.com/resized/sm/upload/ea/6c/h0/iv/black-christmas-1920-1920-1080-1080-crop-000000.jpg?v=25b8e7187c",
+				"poster": "https://a.ltrbxd.com/resized/film-poster/4/1/3/0/5/41305-black-christmas-0-600-0-900-crop.jpg?v=d92adfabac"
+			},
+			"tags": ["rio theatre", "w/ dylan", "w/ ines", "w/ allison", "w/ saher", "w/ saher's alex"],
+			"content": "<p>I know the answer this time around. It’s German Expressionism&nbsp;🔦</p>",
+			"heart": 1,
+			"rewatch": 1
+		},
+		"https://letterboxd.com/ziyiyan/film/club-kid/": {
+			"year": 2026,
+			"month": 12,
+			"day": 11,
+			"movie": {
+				"title": "Club Kid",
+				"year": 2026,
+				"url": "https://letterboxd.com/film/club-kid/",
+				"backdrop": "https://a.ltrbxd.com/resized/sm/upload/w1/i6/58/bq/xPs2mKGLcU7FpYJsMxFCYN8lroH-1920-1920-1080-1080-crop-000000.jpg?v=fcf89d6bd6",
+				"poster": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d"
+			},
+			"tags": ["park theatre", "w/ rajat"],
+			"content": "<p>It’s so touching every fucking one of them deserves an acting&nbsp;award</p>",
+			"heart": 1,
+			"rating": 5
+		},
 		"https://letterboxd.com/ziyiyan/film/the-calm/": {
 			"year": 2026,
 			"month": 12,
@@ -11969,6 +12048,7 @@
 		"w/ evie": "https://letterboxd.com/ziyiyan/tag/w-evie/films/",
 		"w/ lawrence": "https://letterboxd.com/ziyiyan/tag/w-lawrence/films/",
 		"w/ meera": "https://letterboxd.com/ziyiyan/tag/w-meera/films/",
-		"w/ fel": "https://letterboxd.com/ziyiyan/tag/w-fel/films/"
+		"w/ fel": "https://letterboxd.com/ziyiyan/tag/w-fel/films/",
+		"w/ saher's alex": "https://letterboxd.com/ziyiyan/tag/w-saher-s-alex/films/"
 	}
 }
